@@ -1,21 +1,33 @@
 # Hyperclip plugin for Claude
 
-Bundles the Hyperclip remote connector with six skills and two commands that teach Claude how to cut good clips with it.
+Hyperclip turns long recordings into short, captioned clips inside Claude. This plugin connects Claude to your Hyperclip account and adds six guides and one command that teach Claude how to cut good clips.
 
-- `.mcp.json` points at the remote Hyperclip MCP server (`https://mcp.hyperclip.io/mcp`, streamable HTTP, OAuth).
-  The first tool call starts the Hyperclip sign-in (Supabase OAuth) in the browser. Hyperclip only reads and edits the signed-in user's own library and sends clip data to that server; nothing else is fetched or run.
-- `commands/upload-video.md`: `/upload-video [note]` opens the upload card.
-- `commands/upload-video.md`: `/upload-video` adds a recording to your Hyperclip library so you can clip it.
-- `skills/` (each is `SKILL.md`, with longer material in `references/`):
-  - `create-clip`: the end-to-end task (brief, draft, live studio, iterate, QA, render, batches, failures). It is also the `/create-clip [source or brief]` entry in the slash menu; there is no separate command, so the menu shows it once.
-  - `clip-selection`: map-first scouting, hooks, exact cut points, padding, multi-part joins, length, titles.
-  - `clip-craft`: pacing scenarios, punches, two-speaker footage layouts, and what is not in the beta (no graphics or overlays besides captions).
-  - `captions-and-style`: captions on by default, placement and safe zones, looking after changes, fixing wrong words.
-  - `framing-and-platforms`: canvas presets and lengths, fill versus letterbox, manual reframing, canvas-change checklist.
-  - `clip-qa`: the pre-render checklist and the rules for resolving clashes honestly.
+## How it works
 
-Local trial: `claude --plugin-dir ./claude-plugin`, or add the connector URL above as a custom connector in Claude.ai (Settings > Connectors) and upload the skill folders.
-Sign in with any Hyperclip account; you can create one free at https://hyperclip.io/signup.
+- The plugin connects Claude to the Hyperclip server at https://mcp.hyperclip.io/mcp.
+- The first time Claude uses it, you are asked to sign in to your Hyperclip account in the browser. Any Hyperclip account works, and you can create one free at https://hyperclip.io/signup.
+- Hyperclip only reads and edits the signed-in user's own library. Nothing else is fetched or run.
+
+## What is included
+
+- The command `/upload-video` adds a recording to your Hyperclip library so you can clip it.
+- The guide `create-clip` covers the whole task from brief to export. It is also the `/create-clip` entry in the slash menu.
+- The guide `clip-selection` covers finding moments, hooks, exact cut points, padding, joins, length and titles.
+- The guide `clip-craft` covers pacing, punches and two-speaker footage layouts. The beta has captions only, with no other graphics or overlays.
+- The guide `captions-and-style` covers captions, placement, safe zones and fixing wrong words.
+- The guide `framing-and-platforms` covers canvas sizes, lengths per platform, fill versus letterbox and reframing.
+- The guide `clip-qa` is the checklist before exporting.
+
+## What the tools can do
+
+Hyperclip acts only on the signed-in user's own account. Most tools read or edit your library: listing videos and clips, reading transcripts, drafting and editing clips, captions, framing and layouts, and viewing frames. The tools below have real-world effect:
+
+- **Export clips** renders up to 10 clips to MP4 files stored in your Hyperclip library and returns download links. The links are signed and expire after 24 hours, and anyone holding a link can download that file until it expires. Claude is instructed to export only when you say the clip is final.
+- **Delete clips** removes up to 40 clips from your library (they are archived and no longer shown). It refuses to run without confirmation, and Claude is instructed to list the clips and get your explicit OK first. It never deletes source videos.
+- **Add a video** shows an upload card or link so you can upload a recording into your library. Nothing is uploaded unless you pick the file yourself.
+- **Create and copy clips** adds new draft clips to your library.
+
+Hyperclip does not send email or messages, does not publish or post to any social network or website, does not take payments or spend money, and does not change who can access your account or content. There are no share, invite or permission tools. Exporting a clip gives you a file and a download link; posting it anywhere is up to you.
 
 ## Privacy, terms and support
 
