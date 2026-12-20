@@ -1,7 +1,7 @@
 {
   "name": "hyperclip-io",
   "displayName": "hyperclip.io",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Turn long recordings into short, captioned clips in Claude. Can export clips to MP4 with 24-hour download links and delete clips from your library, only when you ask. Never sends email, posts publicly, takes payments or changes access.",
   "author": {
     "name": "hyperclip.io"
