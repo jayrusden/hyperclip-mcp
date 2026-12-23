@@ -29,6 +29,10 @@ Hyperclip acts only on the signed-in user's own account. Most tools read or edit
 
 Hyperclip does not send email or messages, does not publish or post to any social network or website, does not take payments or spend money, and does not change who can access your account or content. There are no share, invite or permission tools. Exporting a clip gives you a file and a download link; posting it anywhere is up to you.
 
+## People in your recordings
+
+Hyperclip does not record anyone. It works only on recordings you upload yourself. To crop a clip to the person talking, it finds where faces and speakers are in the picture and in the transcript. It does not identify who anyone is, does not match faces to names, accounts or other videos, and does not watch or follow people outside the recording you give it. The Hyperclip terms require you to have the consent of the people who appear in what you upload, so telling them is up to you as the uploader. Hyperclip does not tell them on your behalf.
+
 ## Privacy, terms and support
 
 - Privacy policy: https://hyperclip.io/privacy
