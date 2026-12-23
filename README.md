@@ -27,7 +27,7 @@ Hyperclip acts only on the signed-in user's own account. Most tools read or edit
 - **Add a video** shows an upload card or link so you can upload a recording into your library. Nothing is uploaded unless you pick the file yourself.
 - **Create and copy clips** adds new draft clips to your library.
 
-Hyperclip does not send email or messages, does not publish or post to any social network or website, does not take payments or spend money, and does not change who can access your account or content. There are no share, invite or permission tools. Exporting a clip gives you a file and a download link; posting it anywhere is up to you.
+Hyperclip may email you, at your own account address, when an export or an upload finishes and when you connect it to Claude. It does not email or message anyone else, does not publish or post to any social network or website, does not take payments or spend money, and does not change who can access your account or content. There are no share, invite or permission tools. Exporting a clip gives you a file and a download link; posting it anywhere is up to you.
 
 ## People in your recordings
 
